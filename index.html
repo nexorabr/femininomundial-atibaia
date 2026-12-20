@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Espaço Feminino Mundial | Salão em Atibaia</title>
+<meta name="description" content="Unhas e cabelo no Centro de Atibaia. Escolha o serviço e marque pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Newsreader:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--ink:#1f0a12;--ink2:#2c1019;--red:#c4233c;--redl:#ff8a9a;--redd:#a81830;--tq:#19b8b0;--tqd:#0a6661;--rose:#fdeceb;--paper:#fffaf7;--m:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:"Bricolage Grotesque",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.5;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{line-height:1.02;letter-spacing:-.02em;font-weight:800}
+em{font-family:Newsreader,serif;font-weight:500}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--m)}
+section{padding:72px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;font-weight:700;text-decoration:none;font-size:1rem;border-radius:4px;background:var(--red);color:#fff;border:2px solid var(--red)}
+.btn.o{background:transparent;color:#fff;border-color:#fff}
+.dark{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.mer{position:absolute;pointer-events:none;color:rgba(255,255,255,.1)}
+.lab{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--redd);display:block;margin-bottom:14px}
+.dark .lab,.dep .lab{color:var(--tq)}
+nav{position:absolute;top:0;left:0;right:0;z-index:3;padding:14px 0}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+nav b{font-size:1rem;letter-spacing:.02em}
+nav .btn{min-height:44px;padding:0 18px;font-size:.9rem}
+/* topo */
+.hero{padding:96px 0 64px;min-height:100svh}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:36px;position:relative;z-index:2}
+.disco{width:min(100%,520px);aspect-ratio:1;border-radius:50%;overflow:hidden;border:10px solid var(--red);box-shadow:0 0 0 2px var(--ink),0 0 0 4px var(--tq);justify-self:center}
+.disco img{width:100%;height:100%;object-fit:cover}
+.hero h1{font-size:clamp(2.7rem,12vw,5.6rem);margin-bottom:18px}
+.hero h1 em{color:var(--redl);font-weight:500}
+.hero p{max-width:34ch;color:#f2dfe2;margin-bottom:26px;font-size:1.1rem}
+.hero .bt{display:flex;gap:12px;flex-wrap:wrap}
+@media(min-width:900px){.hero .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:56px}.disco{width:min(100%,560px)}}
+/* nota */
+.faixa{background:var(--tq);color:var(--ink);padding:26px 0}
+.faixa .wrap{display:flex;gap:18px 40px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.faixa strong{font-size:2.6rem;line-height:1;font-weight:800}
+.faixa span{font-weight:600}
+/* vitrine */
+.vit h2,.gal h2,.dep h2,.pedido h2,.duv h2,.hor h2{font-size:clamp(2.1rem,8vw,3.6rem);margin-bottom:12px}
+.vit .sub{max-width:44ch;margin-bottom:36px;color:#4a3036}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}
+.cards article{display:flex;flex-direction:column;min-width:0}
+.cards .pic{aspect-ratio:3/4;background:var(--rose);border-radius:999px 999px 6px 6px}
+.cards .pic img{width:100%;height:100%;object-fit:cover}
+.cards h3{font-size:1.2rem;margin:14px 0 6px}
+.cards p{font-size:.92rem;color:#4a3036;margin-bottom:14px;flex:1}
+.cards .btn{min-height:46px;padding:0 14px;font-size:.92rem;background:var(--ink);border-color:var(--ink)}
+@media(min-width:900px){.cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px}}
+/* casa */
+.casa{background:var(--red);color:#fff;position:relative;overflow:hidden}
+.casa .wrap{position:relative;z-index:2;display:grid;gap:32px;grid-template-columns:minmax(0,1fr)}
+.casa .lab{color:#fff}
+.casa p.frase{font-family:Newsreader,serif;font-style:italic;font-size:clamp(1.9rem,7vw,3.2rem);line-height:1.15}
+.casa .carimbo{width:min(100%,420px);border-radius:50%;aspect-ratio:1;object-fit:cover;border:6px solid #fff}
+.casa small{display:block;margin-top:14px;font-size:.95rem}
+.casa .mer{color:rgba(255,255,255,.16)}
+@media(min-width:900px){.casa .wrap{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);align-items:center}}
+/* galeria */
+.gal{background:var(--rose)}
+.mos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+.mos div{overflow:hidden;aspect-ratio:1}
+.mos img{width:100%;height:100%;object-fit:cover}
+.mos .g1{border-radius:50%}.mos .g4{border-radius:50%}
+.mos .g2,.mos .g3{border-radius:6px}.mos .g5{border-radius:6px 6px 999px 999px}.mos .g6{border-radius:999px 999px 6px 6px}
+@media(min-width:900px){.mos{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}}
+/* depoimentos */
+.dep{background:var(--ink2);color:#fff;position:relative;overflow:hidden}
+.dep .wrap{position:relative;z-index:2}
+.dep h2 em{color:var(--redl)}
+.dg{display:grid;gap:16px;grid-template-columns:minmax(0,1fr);margin-top:28px}
+blockquote{padding:26px 22px;border-left:6px solid var(--tq);background:rgba(255,255,255,.06)}
+blockquote p{font-family:Newsreader,serif;font-style:italic;font-size:1.22rem;line-height:1.4;margin-bottom:14px}
+blockquote footer{font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;color:#bfeeea;font-weight:700}
+@media(min-width:900px){.dg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* pedido */
+.pedido form{margin-top:26px;max-width:640px;padding:26px 22px;background:#fff;border:2px solid var(--ink);border-radius:6px}
+.pedido fieldset{border:0;padding:0;margin-bottom:18px}
+.pedido legend{font-weight:800;margin-bottom:12px;font-size:1.15rem}
+.pedido fieldset{display:flex;flex-wrap:wrap;gap:10px}
+.pedido legend{width:100%}
+.pedido label{font-weight:600}
+.pedido fieldset label{display:inline-flex;align-items:center;padding:0 20px;border:2px solid var(--ink);border-radius:999px;background:#fff}
+.pedido label:has(input[type=checkbox]:checked){background:var(--red);border-color:var(--red);color:#fff}
+.pedido label:has(:focus-visible){outline:3px solid var(--tq);outline-offset:2px}
+.pedido input[type=text]{border:2px solid var(--ink);border-radius:4px;padding:0 14px;margin:8px 0 16px;font-family:inherit;background:#fff}
+.pedido [data-msg]{padding:14px;background:var(--rose);border-radius:4px;margin-bottom:18px;font-size:.95rem}
+.pedido .btn{width:100%}
+/* duvidas */
+.duv{background:var(--rose)}
+details{border-bottom:2px solid var(--ink);max-width:760px}
+summary{font-weight:700;font-size:1.1rem;padding:10px 0}
+details p{padding:0 0 20px;max-width:60ch;color:#3d262c}
+/* horario */
+.hor .wrap{display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}
+.hor ul{list-style:none;padding:0;max-width:480px}
+.hor li{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.25)}
+.hor li b{font-weight:700}
+.hor address{font-style:normal;font-size:1.2rem;margin-bottom:22px}
+.hor h2 em{color:var(--redl)}
+@media(min-width:900px){.hor .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer.rod{background:var(--ink);color:#d9c3c8;text-align:center;font-size:.85rem;padding:26px var(--m) 110px;border-top:1px solid rgba(255,255,255,.15)}
+/* fixo */
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:10;transform:translateY(170%);transition:transform .3s;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.fixo.on{transform:none}
+@media(min-width:900px){.fixo{display:none}footer.rod{padding-bottom:26px}}
+@media(min-width:860px){[data-botao-topo]{width:auto!important;max-width:200px;flex:none!important;justify-self:end!important;margin-left:auto}}
+</style></head><body>
+<header class="dark hero">
+<svg class="mer" style="right:-180px;top:-120px;width:760px;height:760px" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width=".6" aria-hidden="true"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="72"/><circle cx="100" cy="100" r="48"/><ellipse cx="100" cy="100" rx="96" ry="40"/><ellipse cx="100" cy="100" rx="40" ry="96"/><ellipse cx="100" cy="100" rx="70" ry="96"/><path d="M4 100h192M100 4v192"/></svg>
+<nav><div class="wrap"><b>Espaço Feminino Mundial</b><a class="btn" data-btn data-botao-topo href="https://wa.me/5511961973992?text=Oi%2C%20Espa%C3%A7o%20Feminino%20Mundial%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Marcar horário</a></div></nav>
+<div class="wrap">
+<div><h1 data-abre="0">Unhas e cabelo, <em>do seu jeito</em>.</h1>
+<p data-abre="1">No Centro de Atibaia, na R. Tomé Franco. Escolha o serviço e marque direto pelo WhatsApp.</p>
+<div class="bt" data-cta-topo data-abre="2"><a class="btn" data-btn href="#horario">Monte o seu horário</a><a class="btn o" data-btn href="#servicos">Ver serviços</a></div></div>
+<div class="disco" data-abre="3"><img src="img/hero.jpg" alt="Mãos com unhas pretas vistas por dentro de uma lâmpada redonda" width="1000" height="1000"></div>
+</div></header>
+<div class="faixa"><div class="wrap"><strong>5,0 no Google</strong><span>239 avaliações de clientes</span><span>Segunda a sábado, das 8h às 19h</span></div></div>
+<section class="vit" id="servicos"><div class="wrap"><span class="lab">Serviços</span><h2>O que você <em>vê nas fotos</em></h2><p class="sub">Toque em marcar e a mensagem já sai pronta no WhatsApp.</p><div class="cards"><article data-entra="foto"><div class="pic"><img src="img/v-unha.jpg" alt="Esmalte claro com a ponta branca, vista de cima sob a luz do salão." loading="lazy" width="900" height="1200"></div><h3>Unhas esmaltadas</h3><p>Esmalte claro com a ponta branca, vista de cima sob a luz do salão.</p><a class="btn" data-btn href="https://wa.me/5511961973992?text=Oi%2C%20Espa%C3%A7o%20Feminino%20Mundial%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio%20para%3A%20Unhas%20esmaltadas.%20Quais%20os%20hor%C3%A1rios%20e%20o%20valor%3F" target="_blank" rel="noopener">Quero marcar</a></article><article data-entra="foto"><div class="pic"><img src="img/v-preta.jpg" alt="Esmalte preto brilhante, em unhas curtas e uniformes." loading="lazy" width="900" height="1200"></div><h3>Unhas pretas</h3><p>Esmalte preto brilhante, em unhas curtas e uniformes.</p><a class="btn" data-btn href="https://wa.me/5511961973992?text=Oi%2C%20Espa%C3%A7o%20Feminino%20Mundial%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio%20para%3A%20Unhas%20pretas.%20Quais%20os%20hor%C3%A1rios%20e%20o%20valor%3F" target="_blank" rel="noopener">Quero marcar</a></article><article data-entra="foto"><div class="pic"><img src="img/v-nailart.jpg" alt="Preto liso com duas unhas decoradas à mão." loading="lazy" width="900" height="1200"></div><h3>Nail art</h3><p>Preto liso com duas unhas decoradas à mão.</p><a class="btn" data-btn href="https://wa.me/5511961973992?text=Oi%2C%20Espa%C3%A7o%20Feminino%20Mundial%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio%20para%3A%20Unhas%20com%20nail%20art.%20Quais%20os%20hor%C3%A1rios%20e%20o%20valor%3F" target="_blank" rel="noopener">Quero marcar</a></article><article data-entra="foto"><div class="pic"><img src="img/v-frances.jpg" alt="Unhas brancas com uma pedrinha, fotografadas na tela do celular." loading="lazy" width="900" height="1200"></div><h3>Francesinha e branco</h3><p>Unhas brancas com uma pedrinha, fotografadas na tela do celular.</p><a class="btn" data-btn href="https://wa.me/5511961973992?text=Oi%2C%20Espa%C3%A7o%20Feminino%20Mundial%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio%20para%3A%20Unhas%20brancas%20ou%20francesinha.%20Quais%20os%20hor%C3%A1rios%20e%20o%20valor%3F" target="_blank" rel="noopener">Quero marcar</a></article><article data-entra="foto"><div class="pic"><img src="img/v-liso.jpg" alt="Cabelo castanho liso e brilhante, até a cintura." loading="lazy" width="900" height="1200"></div><h3>Progressiva e selagem</h3><p>Cabelo castanho liso e brilhante, até a cintura.</p><a class="btn" data-btn href="https://wa.me/5511961973992?text=Oi%2C%20Espa%C3%A7o%20Feminino%20Mundial%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio%20para%3A%20Progressiva%20ou%20selagem.%20Quais%20os%20hor%C3%A1rios%20e%20o%20valor%3F" target="_blank" rel="noopener">Quero marcar</a></article><article data-entra="foto"><div class="pic"><img src="img/v-onda.jpg" alt="Cabelo longo com trança no alto e ondas nas pontas." loading="lazy" width="900" height="1200"></div><h3>Cabelo longo e ondas</h3><p>Cabelo longo com trança no alto e ondas nas pontas.</p><a class="btn" data-btn href="https://wa.me/5511961973992?text=Oi%2C%20Espa%C3%A7o%20Feminino%20Mundial%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio%20para%3A%20Penteado%20em%20cabelo%20longo.%20Quais%20os%20hor%C3%A1rios%20e%20o%20valor%3F" target="_blank" rel="noopener">Quero marcar</a></article></div></div></section>
+<section class="casa"><svg class="mer" style="left:-200px;bottom:-240px;width:680px;height:680px" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width=".6" aria-hidden="true"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="64"/><ellipse cx="100" cy="100" rx="96" ry="44"/><ellipse cx="100" cy="100" rx="44" ry="96"/><path d="M4 100h192"/></svg>
+<div class="wrap"><div><span class="lab">A casa</span><p class="frase" data-palavras>Mundial no nome, Atibaia no endereço: um espaço feminino de unhas e cabelo no Centro.</p><small>Na toalha das fotos de unha aparece o carimbo da casa.</small></div><img class="carimbo" data-entra="sobe" src="img/carimbo.jpg" alt="Carimbo do Espaço Feminino Mundial sobre uma toalha branca" width="480" height="400" loading="lazy"></div></section>
+<section class="gal"><div class="wrap"><span class="lab">Galeria</span><h2>De <em>perto</em></h2><div class="mos"><div class="g1"><img src="img/g1.jpg" alt="" loading="lazy" width="800" height="800"></div><div class="g2"><img src="img/g2.jpg" alt="" loading="lazy" width="800" height="800"></div><div class="g3"><img src="img/g3.jpg" alt="" loading="lazy" width="800" height="800"></div><div class="g4"><img src="img/g4.jpg" alt="" loading="lazy" width="800" height="800"></div><div class="g5"><img src="img/g5.jpg" alt="" loading="lazy" width="800" height="800"></div><div class="g6"><img src="img/g6.jpg" alt="" loading="lazy" width="800" height="800"></div></div></div></section>
+<section class="dep"><svg class="mer" style="right:-220px;top:40px;width:640px;height:640px" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width=".6" aria-hidden="true"><circle cx="100" cy="100" r="96"/><circle cx="100" cy="100" r="60"/><ellipse cx="100" cy="100" rx="96" ry="40"/><ellipse cx="100" cy="100" rx="40" ry="96"/></svg>
+<div class="wrap"><span class="lab">Clientes</span><h2>Quem deu <em>5 estrelas</em></h2><div class="dg"><blockquote data-entra="sobe"><p>Maravilhosaaaa! Atendimento ótimooo, salão muito agradável e cheiroso e o mais importante é que ameiiiii o corte e a escova no meu cabelo! Super indico</p><footer>Bruna M., no Google</footer></blockquote><blockquote data-entra="sobe"><p>Profissional ímpar! Fiz uma progressiva e meu cabelo está simplesmente maravilhoso! O resultado ficou muito além das minhas expectativas. Olha que eu já vinha buscando há um tempo um profissional que realmente cuidasse do meu cabelo e entregasse um resultado de qualidade. Super recomendo!</p><footer>Tarcila D., no Google</footer></blockquote><blockquote data-entra="sobe"><p>Tive que me arrumar lá para um casamento, não sou de atibaia. Viajei 400 km. Ela é uma profissional espetacular, muito atenciosa, calma, educadissima e um preço excelente. Só tenho que agradecer e super recomendo.</p><footer>Marta L., no Google</footer></blockquote><blockquote data-entra="sobe"><p>Fiz uma selagem no salão e fiquei simplesmente encantada com o resultado! Meu cabelo ficou perfeito, super alinhado e com muito brilho. Aproveitei também para cortar o cabelo e estou apaixonada pelo corte. O atendimento foi maravilhoso, com muito cuidado e atenção em cada detalhe. Saí muito feliz e satisfeita. Com certeza voltarei mais vezes!</p><footer>Daniela D., no Google</footer></blockquote></div></div></section>
+<section class="pedido" id="horario"><div class="wrap"><span class="lab">Marque agora</span><h2>Monte o seu <em>horário</em></h2><p>Marque o que você quer fazer e envie. A mensagem chega pronta no WhatsApp do salão.</p>
+<form data-pedido="5511961973992" data-oi="Oi, Espaço Feminino Mundial! Vim pelo site e quero" data-verbo="marcar" data-vazio="marcar um horário" data-fim="Quais os horários e o valor?">
+<fieldset><legend>O que vai ser?</legend><label><input type="checkbox" value="unhas" checked>Unhas</label><label><input type="checkbox" value="progressiva">Progressiva</label><label><input type="checkbox" value="selagem">Selagem</label><label><input type="checkbox" value="corte">Corte</label><label><input type="checkbox" value="escova">Escova</label><label><input type="checkbox" value="penteado">Penteado</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Dia que prefere, foto de referência">
+<p data-msg aria-live="polite">Oi, Espaço Feminino Mundial! Vim pelo site e quero marcar um horário.</p>
+<a class="btn" data-btn data-envia href="https://wa.me/5511961973992" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="wrap"><span class="lab">Dúvidas</span><h2>Antes de <em>marcar</em></h2>
+<details><summary>Como marco meu horário?</summary><p>Escolha o serviço em Monte o seu horário e toque em enviar. A conversa abre no WhatsApp do salão com a mensagem pronta.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa. Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário de atendimento?</summary><p>De segunda a sábado, das 8h às 19h. Domingo fechado.</p></details>
+<details><summary>Onde fica?</summary><p>R. Tomé Franco, 397, sala 1, Centro, Atibaia (SP).</p></details>
+<details><summary>Faz penteado para evento?</summary><p>Uma cliente contou na avaliação que se arrumou lá para um casamento. Para a sua data, pergunte no WhatsApp.</p></details>
+<details><summary>Quais serviços de cabelo?</summary><p>Nas avaliações aparecem progressiva, selagem, corte e escova. Para outros, pergunte no WhatsApp.</p></details>
+</div></section>
+<section class="dark hor"><div class="wrap"><div><span class="lab">Horário e endereço</span><h2>Venha <em>nos visitar</em></h2><address>R. Tomé Franco, 397, sala 1<br>Centro, Atibaia, SP<br>CEP 12940-680</address><a class="btn" data-btn href="https://wa.me/5511961973992?text=Oi%2C%20Espa%C3%A7o%20Feminino%20Mundial%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+<ul><li><span>Segunda a sábado</span><b>8h às 19h</b></li><li><span>Domingo</span><b>Fechado</b></li></ul></div></section>
+<footer class="rod">Espaço Feminino Mundial, Atibaia (SP)</footer>
+<a class="btn fixo" data-btn href="https://wa.me/5511961973992?text=Oi%2C%20Espa%C3%A7o%20Feminino%20Mundial%21%20Vim%20pelo%20site%20e%20quero%20marcar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">Marcar pelo WhatsApp</a>
+<script>(function(){var f=document.querySelector('.fixo');function t(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',t,{passive:true});t()})()</script>
+<script src="kit.js" defer></script>
+</body></html>
